@@ -55,7 +55,7 @@ with `.pkgmeta`. It uploads to CurseForge only on a version tag, and only when b
 of these are set:
 
 - the repository secret `CF_API_KEY` (a CurseForge API token)
-- a real `## X-Curse-Project-ID:` in the addon TOC (`0` means not set up)
+- the CurseForge project ID in the addon TOC (`## X-Curse-Project-ID: 1853816`)
 
 Otherwise it only packages, and checks that the CurseForge zip has the same files
 as the GitHub zip. The packager reads `## Interface: 16001` as WoW Forever
